@@ -18,7 +18,6 @@ import studio.magemonkey.codex.util.StringUT;
 import studio.magemonkey.divinity.Divinity;
 import studio.magemonkey.divinity.api.event.EntityStatsBonusUpdateEvent;
 import studio.magemonkey.divinity.modules.list.sets.SetManager;
-import studio.magemonkey.divinity.stats.bonus.BonusMap;
 import studio.magemonkey.divinity.config.EngineCfg;
 import studio.magemonkey.divinity.hooks.HookClass;
 import studio.magemonkey.divinity.hooks.HookLevel;
